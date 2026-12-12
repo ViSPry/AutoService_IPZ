@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="AutoService.Views.LoginWindow" Title="Автосервіс — Вхід" Width="430" Height="475" WindowStartupLocation="CenterScreen">
+    <StackPanel Margin="35">
+        <TextBlock Text="АВТОСЕРВІС" FontSize="25" FontWeight="Bold" Foreground="{StaticResource Accent}" HorizontalAlignment="Center" Margin="0,5,0,18"/>
+        <TextBlock Text="Логін"/>
+        <TextBox x:Name="LoginBox"/>
+        <TextBlock Text="Пароль"/>
+        <PasswordBox x:Name="PasswordInput"/>
+        <Button Content="Увійти" Click="Login_Click"/>
+        <Button Content="Зареєструватися" Click="Register_Click" Background="#5C748D"/>
+        <Button Content="Продовжити як гість" Click="Guest_Click" Background="#5C748D"/>
+        <TextBlock Text="Адміністратор входить через ту саму форму." Foreground="Gray" FontSize="11" TextWrapping="Wrap"/>
+    </StackPanel>
+</Window>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="AutoService.Views.CarWindow" Title="Додати автомобіль" Width="440" Height="510" WindowStartupLocation="CenterOwner">
+    <StackPanel Margin="30">
+        <TextBlock Text="Новий автомобіль" FontSize="22" FontWeight="Bold"/>
+        <TextBlock Text="Марка"/>
+        <ComboBox x:Name="BrandBox" SelectionChanged="Selection_Changed"/>
+        <TextBlock Text="Рік випуску"/>
+        <ComboBox x:Name="YearBox" SelectionChanged="Selection_Changed"/>
+        <TextBlock Text="Модель"/>
+        <ComboBox x:Name="ModelBox"/>
+        <TextBlock Text="VIN (17 символів)"/>
+        <TextBox Text="{Binding Vin, UpdateSourceTrigger=PropertyChanged}"/>
+        <TextBlock Text="Каталог моделей навчальний, вибір залежить від марки та року." Foreground="Gray" TextWrapping="Wrap" FontSize="11"/>
+        <Button Content="Зберегти" Click="Save_Click"/>
+        <Button Content="Скасувати" Click="Cancel_Click" Background="#5C748D"/>
+    </StackPanel>
+</Window>

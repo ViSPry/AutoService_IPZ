@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="AutoService.Views.GuestWindow" Title="Автосервіс — Гість" Width="690" Height="540" WindowStartupLocation="CenterScreen">
+    <DockPanel Margin="25">
+        <StackPanel DockPanel.Dock="Top">
+            <TextBlock Text="Ласкаво просимо до автосервісу!" FontSize="23" FontWeight="Bold" Foreground="{StaticResource Accent}"/>
+            <TextBlock Text="Ознайомтеся з послугами. Для запису на ремонт потрібно зареєструватися." TextWrapping="Wrap" Margin="0,10,0,12"/>
+            <WrapPanel Margin="0,0,0,12">
+                <Button Content="Зареєструватися" Click="Register_Click"/>
+                <Button Content="Повернутися до входу" Click="Back_Click" Background="#5C748D"/>
+            </WrapPanel>
+        </StackPanel>
+        <TabControl>
+            <TabItem Header="Послуги">
+                <ListBox FontSize="15">
+                    <ListBoxItem Content="Детейлінг — очищення та догляд за авто"/>
+                    <ListBoxItem Content="Діагностика — перевірка стану автомобіля"/>
+                    <ListBoxItem Content="Заміна мастила — планове обслуговування"/>
+                    <ListBoxItem Content="Шиномонтаж — заміна та балансування коліс"/>
+                    <ListBoxItem Content="Ремонт гальм — перевірка та ремонт"/>
+                    <ListBoxItem Content="Технічне обслуговування — планові роботи"/>
+                </ListBox>
+            </TabItem>
+            <TabItem Header="Каталог автомобілів">
+                <StackPanel Margin="15">
+                    <TextBlock Text="Марка"/>
+                    <ComboBox x:Name="BrandBox" SelectionChanged="Selection_Changed"/>
+                    <TextBlock Text="Рік"/>
+                    <ComboBox x:Name="YearBox" SelectionChanged="Selection_Changed"/>
+                    <TextBlock Text="Доступні моделі (демонстраційний список)"/>
+                    <ListBox x:Name="ModelsList" Height="200"/>
+                </StackPanel>
+            </TabItem>
+        </TabControl>
+    </DockPanel>
+</Window>

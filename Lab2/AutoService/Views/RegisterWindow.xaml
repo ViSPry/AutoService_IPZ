@@ -1,0 +1,3 @@
+<Window x:Class="AutoService.Views.RegisterWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Реєстрація" Width="420" Height="430" WindowStartupLocation="CenterOwner">
+ <StackPanel Margin="30"><TextBlock Text="Реєстрація клієнта" FontSize="22" FontWeight="Bold"/><TextBlock Text="Ім'я"/><TextBox Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}"/><TextBlock Text="Логін"/><TextBox Text="{Binding Login, UpdateSourceTrigger=PropertyChanged}"/><TextBlock Text="Пароль"/><TextBox Text="{Binding Password, UpdateSourceTrigger=PropertyChanged}"/><Button Content="Зареєструватися" Click="Save_Click"/><Button Content="Скасувати" Click="Cancel_Click"/></StackPanel>
+</Window>
